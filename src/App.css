@@ -1,0 +1,46 @@
+.app-container {
+  width: 400px;
+  margin: 40px auto;
+  text-align: center;
+  font-family: Arial;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 10px;
+}
+
+.task-form button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f2f2f2;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.task-item.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.task-item:hover {
+  background: #e0e0e0;
+}
+
+.buttons button {
+  margin-left: 8px;
+  cursor: pointer;
+}
